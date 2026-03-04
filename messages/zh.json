@@ -1,0 +1,77 @@
+{
+  "brand": "图利",
+  "brandEn": "Tooly",
+  "nav": {
+    "tools": "工具",
+    "blog": "博客"
+  },
+  "home": {
+    "title": "在线工具箱",
+    "subtitle": "开发与日常常用工具，简洁好用",
+    "intro": "图利（Tooly）提供开发与日常场景常用的在线工具，无需安装、即开即用，支持中英双语。",
+    "getStarted": "立即开始",
+    "viewAllTools": "查看全部功能",
+    "myFavorites": "我的收藏",
+    "recent": "最近使用",
+    "clearRecent": "清空记录",
+    "recommended": "推荐工具",
+    "searchPlaceholder": "搜索工具…",
+    "noFavorites": "暂无收藏，在分类中添加常用工具",
+    "noRecent": "暂无使用记录",
+    "searchResults": "搜索结果",
+    "allCategories": "全部分类"
+  },
+  "tool": {
+    "favorite": "收藏",
+    "favorited": "已收藏",
+    "addToFavorites": "添加至收藏"
+  },
+  "category": {
+    "developer": "开发工具",
+    "encode": "编码与加密",
+    "data": "数据与格式",
+    "network": "网络与请求",
+    "reference": "文档与对照表",
+    "others": "其他"
+  },
+  "categoryPage": {
+    "hint": "选择左侧子项或下方卡片进入工具"
+  },
+  "common": {
+    "copy": "复制",
+    "copied": "已复制",
+    "clear": "清除",
+    "result": "结果",
+    "input": "输入",
+    "output": "输出",
+    "sample": "示例",
+    "convert": "转换",
+    "format": "格式化",
+    "minify": "压缩",
+    "decode": "解码",
+    "encode": "编码",
+    "generate": "生成",
+    "escape": "转义",
+    "unescape": "反转义"
+  },
+  "blog": {
+    "title": "博客",
+    "subtitle": "工具使用说明与开发小技巧，支持中英双语。",
+    "home": "首页",
+    "backToBlog": "返回博客",
+    "noPosts": "暂无文章"
+  },
+  "tools": {
+    "quantity": "数量",
+    "length": "长度",
+    "uppercase": "大写",
+    "digits": "数字",
+    "symbols": "符号",
+    "copyAll": "一键复制",
+    "compare": "对比",
+    "textA": "文本 A",
+    "textB": "文本 B",
+    "diffLeft": "差异（左）",
+    "diffRight": "差异（右）"
+  }
+}

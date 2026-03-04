@@ -1,0 +1,8 @@
+{
+  "id": "qrcode",
+  "nameZh": "二维码生成",
+  "nameEn": "QR Code Generator",
+  "category": "others",
+  "descriptionZh": "文本生成二维码图片",
+  "descriptionEn": "Generate QR code from text"
+}

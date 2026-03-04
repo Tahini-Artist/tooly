@@ -1,0 +1,8 @@
+{
+  "id": "json-format",
+  "nameZh": "JSON 格式化/校验",
+  "nameEn": "JSON Format/Validate",
+  "category": "developer",
+  "descriptionZh": "格式化、压缩、校验 JSON，高亮或树形展示",
+  "descriptionEn": "Format, minify, validate JSON with tree view"
+}

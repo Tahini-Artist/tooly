@@ -1,0 +1,8 @@
+{
+  "id": "regex-test",
+  "nameZh": "正则表达式测试",
+  "nameEn": "Regex Tester",
+  "category": "developer",
+  "descriptionZh": "正则测试、匹配与替换",
+  "descriptionEn": "Test regex, match and replace"
+}

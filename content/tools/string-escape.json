@@ -1,0 +1,8 @@
+{
+  "id": "string-escape",
+  "nameZh": "字符串转义",
+  "nameEn": "String Escape",
+  "category": "encode",
+  "descriptionZh": "C/JavaScript 风格字符串转义与反转义",
+  "descriptionEn": "Escape and unescape strings (C/JS style)"
+}

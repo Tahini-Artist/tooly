@@ -1,0 +1,77 @@
+{
+  "brand": "Tooly",
+  "brandEn": "Tooly",
+  "nav": {
+    "tools": "Tools",
+    "blog": "Blog"
+  },
+  "home": {
+    "title": "Online Tools",
+    "subtitle": "Developer & daily utilities, simple and useful",
+    "intro": "Tooly provides online tools for development and daily use. No install, use in browser, with Chinese and English.",
+    "getStarted": "Get Started",
+    "viewAllTools": "View All Tools",
+    "myFavorites": "My Favorites",
+    "recent": "Recent",
+    "clearRecent": "Clear history",
+    "recommended": "Recommended",
+    "searchPlaceholder": "Search tools…",
+    "noFavorites": "No favorites yet. Add tools from categories.",
+    "noRecent": "No recent tools",
+    "searchResults": "Search results",
+    "allCategories": "All categories"
+  },
+  "tool": {
+    "favorite": "Favorite",
+    "favorited": "Favorited",
+    "addToFavorites": "Add to favorites"
+  },
+  "category": {
+    "developer": "Developer",
+    "encode": "Encode / Crypto",
+    "data": "Data & Format",
+    "network": "Network",
+    "reference": "Reference",
+    "others": "Others"
+  },
+  "categoryPage": {
+    "hint": "Select a tool from the left sidebar or the cards below"
+  },
+  "common": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "clear": "Clear",
+    "result": "Result",
+    "input": "Input",
+    "output": "Output",
+    "sample": "Sample",
+    "convert": "Convert",
+    "format": "Format",
+    "minify": "Minify",
+    "decode": "Decode",
+    "encode": "Encode",
+    "generate": "Generate",
+    "escape": "Escape",
+    "unescape": "Unescape"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tool guides and dev tips, in Chinese and English.",
+    "home": "Home",
+    "backToBlog": "Back to Blog",
+    "noPosts": "No posts yet"
+  },
+  "tools": {
+    "quantity": "Quantity",
+    "length": "Length",
+    "uppercase": "Uppercase",
+    "digits": "Digits",
+    "symbols": "Symbols",
+    "copyAll": "Copy all",
+    "compare": "Compare",
+    "textA": "Text A",
+    "textB": "Text B",
+    "diffLeft": "Diff (left)",
+    "diffRight": "Diff (right)"
+  }
+}

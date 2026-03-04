@@ -1,0 +1,8 @@
+{
+  "id": "html-escape",
+  "nameZh": "HTML 转义/反转义",
+  "nameEn": "HTML Escape/Unescape",
+  "category": "encode",
+  "descriptionZh": "HTML 实体与原文互转",
+  "descriptionEn": "HTML entity encode/decode"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "unicode-utf8",
+  "nameZh": "Unicode / UTF-8 编解码",
+  "nameEn": "Unicode / UTF-8 Encode Decode",
+  "category": "encode",
+  "descriptionZh": "Unicode 与 UTF-8 互转",
+  "descriptionEn": "Convert between Unicode and UTF-8"
+}

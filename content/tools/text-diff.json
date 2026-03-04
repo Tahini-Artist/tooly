@@ -1,0 +1,8 @@
+{
+  "id": "text-diff",
+  "nameZh": "文本差异对比",
+  "nameEn": "Text Diff",
+  "category": "others",
+  "descriptionZh": "两段文本 diff，高亮差异",
+  "descriptionEn": "Compare two texts with diff highlight"
+}

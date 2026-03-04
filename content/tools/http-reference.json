@@ -1,0 +1,8 @@
+{
+  "id": "http-reference",
+  "nameZh": "HTTP 对照表",
+  "nameEn": "HTTP Reference",
+  "category": "network",
+  "descriptionZh": "HTTP 状态码、方法、Content-Type 对照",
+  "descriptionEn": "HTTP status codes, methods, Content-Type reference"
+}

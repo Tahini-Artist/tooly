@@ -1,0 +1,8 @@
+{
+  "id": "uuid",
+  "nameZh": "UUID 生成",
+  "nameEn": "UUID Generator",
+  "category": "data",
+  "descriptionZh": "单个或批量生成 UUID，一键复制",
+  "descriptionEn": "Generate single or batch UUIDs"
+}

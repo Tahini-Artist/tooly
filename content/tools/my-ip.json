@@ -1,0 +1,8 @@
+{
+  "id": "my-ip",
+  "nameZh": "我的 IP / User-Agent",
+  "nameEn": "My IP / User-Agent",
+  "category": "network",
+  "descriptionZh": "查看本机 IP 与 User-Agent",
+  "descriptionEn": "View your IP and User-Agent"
+}

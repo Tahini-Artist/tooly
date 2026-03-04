@@ -1,0 +1,8 @@
+{
+  "id": "text-to-json",
+  "nameZh": "文本/列表转 JSON",
+  "nameEn": "Text/List to JSON",
+  "category": "data",
+  "descriptionZh": "多行文本或列表转为 JSON 数组",
+  "descriptionEn": "Convert lines or list to JSON array"
+}

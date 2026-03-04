@@ -1,0 +1,8 @@
+{
+  "id": "json-entity",
+  "nameZh": "JSON 转实体类",
+  "nameEn": "JSON to Entity Class",
+  "category": "developer",
+  "descriptionZh": "JSON 转 Java/C#/TypeScript/Go 实体类",
+  "descriptionEn": "Convert JSON to entity classes (Java, C#, TS, Go)"
+}

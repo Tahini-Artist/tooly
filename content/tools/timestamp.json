@@ -1,0 +1,8 @@
+{
+  "id": "timestamp",
+  "nameZh": "时间戳转换",
+  "nameEn": "Timestamp Converter",
+  "category": "developer",
+  "descriptionZh": "Unix 时间戳与可读日期时间互转",
+  "descriptionEn": "Unix timestamp ↔ human-readable date"
+}

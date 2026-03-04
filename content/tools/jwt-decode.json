@@ -1,0 +1,8 @@
+{
+  "id": "jwt-decode",
+  "nameZh": "JWT 解码",
+  "nameEn": "JWT Decode",
+  "category": "developer",
+  "descriptionZh": "解析 JWT Header/Payload（仅客户端）",
+  "descriptionEn": "Decode JWT header and payload"
+}

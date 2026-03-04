@@ -1,0 +1,8 @@
+{
+  "id": "port-table",
+  "nameZh": "常用端口表",
+  "nameEn": "Common Ports",
+  "category": "reference",
+  "descriptionZh": "常用 TCP/UDP 端口对照",
+  "descriptionEn": "Common TCP/UDP port reference"
+}

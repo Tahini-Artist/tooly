@@ -1,0 +1,8 @@
+{
+  "id": "curl-to-code",
+  "nameZh": "Curl 转代码",
+  "nameEn": "Curl to Code",
+  "category": "network",
+  "descriptionZh": "将 Curl 命令转为各语言请求代码",
+  "descriptionEn": "Convert curl command to language code"
+}

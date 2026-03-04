@@ -1,0 +1,8 @@
+{
+  "id": "random-string",
+  "nameZh": "随机字符串生成",
+  "nameEn": "Random String Generator",
+  "category": "data",
+  "descriptionZh": "随机数、随机字符串，可指定长度与字符集",
+  "descriptionEn": "Generate random numbers or strings"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "sql-format",
+  "nameZh": "SQL 格式化/压缩",
+  "nameEn": "SQL Format/Minify",
+  "category": "developer",
+  "descriptionZh": "SQL 语句格式化或压缩",
+  "descriptionEn": "Format or minify SQL statements"
+}

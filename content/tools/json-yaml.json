@@ -1,0 +1,8 @@
+{
+  "id": "json-yaml",
+  "nameZh": "JSON 转 YAML / YAML 转 JSON",
+  "nameEn": "JSON ↔ YAML",
+  "category": "developer",
+  "descriptionZh": "JSON 与 YAML 双向转换",
+  "descriptionEn": "Convert between JSON and YAML"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "ip-convert",
+  "nameZh": "IP 与数字互转",
+  "nameEn": "IP ↔ Number",
+  "category": "network",
+  "descriptionZh": "IPv4 地址与整数互转",
+  "descriptionEn": "Convert between IPv4 and integer"
+}

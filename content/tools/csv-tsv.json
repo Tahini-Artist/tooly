@@ -1,0 +1,8 @@
+{
+  "id": "csv-tsv",
+  "nameZh": "CSV / TSV 转换",
+  "nameEn": "CSV / TSV Converter",
+  "category": "data",
+  "descriptionZh": "CSV 与 TSV 互转、分隔符转换",
+  "descriptionEn": "Convert between CSV and TSV, change delimiter"
+}

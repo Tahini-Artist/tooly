@@ -1,0 +1,8 @@
+{
+  "id": "cron-gen",
+  "nameZh": "Cron 表达式生成/校验",
+  "nameEn": "Cron Generator/Validator",
+  "category": "developer",
+  "descriptionZh": "生成或校验 Cron 表达式",
+  "descriptionEn": "Generate or validate cron expressions"
+}

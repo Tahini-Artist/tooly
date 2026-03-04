@@ -1,0 +1,8 @@
+{
+  "id": "url-encode",
+  "nameZh": "URL 编码/解码",
+  "nameEn": "URL Encode/Decode",
+  "category": "encode",
+  "descriptionZh": "URL 编解码，支持批量",
+  "descriptionEn": "URL encode and decode"
+}

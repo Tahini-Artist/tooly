@@ -1,0 +1,8 @@
+{
+  "id": "base-convert",
+  "nameZh": "进制转换",
+  "nameEn": "Base Converter",
+  "category": "others",
+  "descriptionZh": "二/八/十/十六进制互转",
+  "descriptionEn": "Convert between binary, octal, decimal, hex"
+}

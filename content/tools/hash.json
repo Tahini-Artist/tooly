@@ -1,0 +1,8 @@
+{
+  "id": "hash",
+  "nameZh": "MD5 / SHA 哈希",
+  "nameEn": "MD5 / SHA Hash",
+  "category": "encode",
+  "descriptionZh": "计算字符串的 MD5、SHA-256 等哈希",
+  "descriptionEn": "Compute MD5, SHA-256 and other hashes"
+}

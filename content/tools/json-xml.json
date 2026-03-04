@@ -1,0 +1,8 @@
+{
+  "id": "json-xml",
+  "nameZh": "JSON 转 XML / XML 转 JSON",
+  "nameEn": "JSON ↔ XML",
+  "category": "developer",
+  "descriptionZh": "双向转换，可选格式化",
+  "descriptionEn": "Convert between JSON and XML"
+}
